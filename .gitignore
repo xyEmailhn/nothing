@@ -25,7 +25,7 @@ luac.out
 *.def
 *.exp
 
-# Shared objects (inc. Windows DLLs)
+# Shared objects (shared libraries)
 *.dll
 *.so
 *.so.*
@@ -39,3 +39,9 @@ luac.out
 *.x86_64
 *.hex
 
+# Generated corpus outputs
+/data/raw/
+/data/corpus/
+/data/manifest.jsonl
+__pycache__/
+*.py[cod]
