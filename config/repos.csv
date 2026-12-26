@@ -1,0 +1,7 @@
+owner,repo,category,language,allowed_licenses
+microsoft,TypeScript,language,TypeScript,"MIT"
+python,cpython,language,Python,"PSF-2.0"
+golang,go,language,Go,"BSD-3-Clause"
+rust-lang,rust,language,Rust,"MIT,Apache-2.0"
+TheAlgorithms,Python,algorithms,Python,"MIT"
+TheAlgorithms,JavaScript,algorithms,JavaScript,"MIT"
